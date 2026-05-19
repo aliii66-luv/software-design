@@ -1,0 +1,19 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace lab7.Model
+{
+    public  class Books
+    {
+
+        [Key]
+        public int BookID { get; set; }
+        public string Title { get; set; }
+        public int AuthorID { get; set; }
+        public virtual Author Author { get; set; }
+    }
+}

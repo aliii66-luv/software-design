@@ -6,5 +6,7 @@ namespace lab5
 		{
 			InitializeComponent();
 		}
+//<<<<<<< Updated upstream
 	}
 }
+
